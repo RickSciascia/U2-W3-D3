@@ -11,9 +11,12 @@
       crossorigin="anonymous"
     />
   </head>
-  <body>
-    <header class="m-3">
+  <body class="bg-black text-light">
+    <header class="m-3 d-flex justify-content-around align-items-center">
       <h1>Libreria</h1>
+      <h1>
+        <a class="text-light text-decoration-none" href="#cart">Carrello</a>
+      </h1>
     </header>
     <main class="m-3">
       <h2 class="my-4">Libri più popolari:</h2>
@@ -22,6 +25,9 @@
           class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3"
           id="cardContainer"
         ></div>
+      </div>
+      <div id="cart">
+        <h2>Sezione Carrello:</h2>
       </div>
     </main>
     <footer class="m-3">
